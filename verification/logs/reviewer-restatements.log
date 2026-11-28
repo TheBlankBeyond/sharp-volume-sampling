@@ -1,0 +1,19 @@
+warning: mathlib: repository '<workspace>\tmp\release002-final-build\.lake/packages\mathlib' has local changes
+warning: plausible: repository '<workspace>\tmp\release002-final-build\.lake/packages\plausible' has local changes
+warning: LeanSearchClient: repository '<workspace>\tmp\release002-final-build\.lake/packages\LeanSearchClient' has local changes
+warning: importGraph: repository '<workspace>\tmp\release002-final-build\.lake/packages\importGraph' has local changes
+warning: proofwidgets: repository '<workspace>\tmp\release002-final-build\.lake/packages\proofwidgets' has local changes
+warning: aesop: repository '<workspace>\tmp\release002-final-build\.lake/packages\aesop' has local changes
+warning: Qq: repository '<workspace>\tmp\release002-final-build\.lake/packages\Qq' has local changes
+warning: batteries: repository '<workspace>\tmp\release002-final-build\.lake/packages\batteries' has local changes
+warning: Cli: repository '<workspace>\tmp\release002-final-build\.lake/packages\Cli' has local changes
+'ReviewerCheck.claimB_forall_exists_forall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewerCheck.claimA_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewerCheck.claimE_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PriceOfChoosingTwo.canonicalSignedOrbitDistance : PriceOfChoosingTwo.Mat4 → Real :=
+fun Q =>
+  @Metric.infDist PriceOfChoosingTwo.Mat4
+    (@SeminormedAddCommGroup.toPseudoMetricSpace PriceOfChoosingTwo.Mat4
+      (@NormedAddCommGroup.toSeminormedAddCommGroup PriceOfChoosingTwo.Mat4
+        PriceOfChoosingTwo.projectorFrobeniusNormedAddCommGroup))
+    Q PriceOfChoosingTwo.canonicalSignedOrbitSet

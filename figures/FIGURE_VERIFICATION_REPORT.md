@@ -1,0 +1,9 @@
+# Figure verification report
+
+The academic and public discovery figures were generated from supplied mathematical data by scripts/build_visualization.py, without generative images. The social image has a separately arranged 1600 × 1000 layout. PDFs and SVGs are vector outputs; SVG typography is outlined for portable rendering, with high-resolution PNGs also supplied.
+
+The figure data received 883 independently coded same-project numerical comparisons at 120-digit precision, including all sixteen displayed matrix coordinates, six pair probabilities and errors, 161 curve points and strictly positive gap values. The largest absolute discrepancy was approximately 1.02e-92. The fixed-plane formulas and positivity identity were separately checked exactly. Exact algebraic enumeration gives 48 projectors and verifies the complement witness. These are supporting checks, not a numerical proof of the universal theorem or an independent human review.
+
+All fourteen manuscript pages, both scientific PNG/SVG layouts, the social image, and the final discovery PDF were visually inspected. The academic PDF was also inspected embedded in the manuscript. No text overlap, clipping or missing labels remained. The sources distinguish the fixed limiting-extremal plane from a finite-spectrum optimizer. Panel C plots a positive logarithmic gap; no positive-spectrum equality is illustrated. Panel D and the social image state the spectrum → worst orientation → best pair order and real four-dimensional, two-column restriction. Auxiliary equality means one of 48 projectors, while original spectral sharpness is limiting only.
+
+Machine evidence is in data/academic_visual_audit.json, data/fixed-plane-curve-certificate.json and data/ancillary-orbit.json. The source and final-format hashes are in that audit and the package manifest. The rendering audit is a same-project editorial inspection, not outside scientific validation.

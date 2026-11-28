@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "domain": "0 < epsilon <= 1",
+  "arithmetic": "Exact Q(sqrt5) rational identities and rational squared sign comparisons",
+  "identities": 3,
+  "inverse_block_formulas": 3,
+  "gap_formula": "epsilon*(epsilon**2 + epsilon*(3/2 - sqrt(5)/2) - 1/2 + sqrt(5)/2)/((6*epsilon + 6)*(epsilon - 1/4 + sqrt(5)/4))",
+  "fixed_plane_minimum": "epsilon + epsilon/(eta+(1-eta)*epsilon)",
+  "scope": "Exact fixed-plane illustration certificate; not a formula for optimized x2"
+}

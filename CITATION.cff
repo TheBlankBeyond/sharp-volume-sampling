@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this preliminary research finding and identify the version used."
+title: "The Price of Choosing Two: A sharp volume-sampling comparison for the best column pair under worst orientation in real dimension four"
+authors:
+  - name: "The Blank Beyond"
+version: "0.2.0-preliminary"
+abstract: "For real four-dimensional positive spectra and two-column selection, the sharp worst-orientation comparison with ordinary volume sampling is (3+sqrt(5))/6. The infimum is unattained; the release includes equality classification and spectral and normalized plane rigidity. AI-conducted and cross-model AI-reviewed; no independent human academic peer review."
+keywords:
+  - volume sampling
+  - column subset selection
+  - sharp inequalities
+  - Lean
+  - rigidity

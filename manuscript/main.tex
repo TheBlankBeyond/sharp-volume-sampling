@@ -1,0 +1,780 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,hyperref,fancyhdr,microtype}
+\usepackage{graphicx,xcolor,needspace}
+\setlength{\emergencystretch}{1.5em}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black}
+\hypersetup{pdfauthor={The Blank Beyond},pdftitle={A sharp volume-sampling comparison for the best column pair under worst orientation in real dimension four},pdfsubject={Preliminary mathematical finding},pdfkeywords={volume sampling, column subset selection, real dimension four}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Sharp four-dimensional volume sampling}
+\fancyhead[R]{\small Preliminary finding}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\cs}{c_\star}
+\title{A sharp volume-sampling comparison for the best column pair under worst orientation in real dimension four}
+\author{The Blank Beyond}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a positive spectrum $\lambda\in\R^4$, let $x_2(\lambda)$ be the minimum
+two-column Nystr\"om trace residual, maximized over real orthogonal
+eigenvector orientations. Let $y_2(\lambda)$ be the expected residual under
+ordinary size-two volume sampling. We give a constructive proof that
+$x_2(\lambda)>\cs y_2(\lambda)$, where $\cs=(3+\sqrt5)/6$, and prove that
+the constant is optimal. Sharpness follows from a rank-two projector boundary
+game and a weighted complementary-minor inequality. The infimum is unattained
+for positive spectra. An ordered spectral sequence is asymptotically sharp
+exactly when $\lambda_3/\lambda_2\to0$ and $\lambda_4/\lambda_3\to1$.
+Under this spectral regime, normalized near-maximizing orientations have tail projectors approaching an explicitly defined finite signed-coordinate orbit.
+The classical volume-sampling expectation is credited to prior work; the
+proposed original increment is the sharp comparison and its rigidity.
+The comparison fixes the spectrum, maximizes over real orientations, and
+then selects the best pair; it is not a guarantee for each individual matrix.
+\end{abstract}
+
+\section{Problem and scope}
+Let $K\in\R^{4\times4}$ be symmetric positive definite. For a two-element
+coordinate set $I$, write
+\[
+R_I(K)=\Tr\bigl(K-K_{:,I}K_{I,I}^{-1}K_{I,:}\bigr).
+\]
+If $K=A^\top A$, this is the sum of squared distances of all four columns of
+$A$ from the span of the selected two. Throughout, eigenvalues are listed in nonincreasing order; this does not restrict the underlying matrices. For a positive spectrum $\lambda$, put
+\[
+x_2(\lambda)=\max_{V\in O(4)}\min_{|I|=2}R_I(V^\top\diag(\lambda)V).
+\]
+Ordinary size-two volume sampling assigns probability
+$\det K_{I,I}/e_2(\lambda)$ to $I$. Its expected residual is
+\begin{equation}\label{eq:mean}
+y_2(\lambda)=3\frac{e_3(\lambda)}{e_2(\lambda)}.
+\end{equation}
+Here $e_j$ is the elementary symmetric polynomial. The max--min order matters:
+we choose an adverse orientation and then its best pair. Always $x_2\le y_2$.
+
+The expectation identity is classical volume-sampling mathematics
+\cite{deshpande,guruswami,fornace}. For completeness, multiplication of
+$R_I$ by $\det K_{I,I}$ gives the sum of the two bordered principal
+three-minors. Summing over $I$ counts each principal three-minor three times,
+which proves \eqref{eq:mean}.
+
+The general fixed-spectrum comparison for arbitrary $n,k$ is posed in
+Problem~4.7 of the Simons workshop report \cite{amsel}, attributed there to
+Mark Fornace. We treat only real $n=4,k=2$ and do not resolve the general
+problem or its variance and higher-moment questions. No exact formula for
+$x_2(\lambda)$ at a fixed spectrum is established. The result provides no
+new selection algorithm, computational speedup or demonstrated application.
+
+\begin{theorem}[Sharp comparison]\label{thm:main}
+For every positive $\lambda\in\R^4$,
+\[
+x_2(\lambda)>\frac{3+\sqrt5}{6}\,y_2(\lambda),\qquad
+\inf_{\lambda>0}\frac{x_2(\lambda)}{y_2(\lambda)}=\frac{3+\sqrt5}{6}.
+\]
+The infimum is not attained in the positive cone.
+\end{theorem}
+
+\subsection{Known formulations and the proposed contribution}
+The inverse-submatrix extremal problem is established prior context, not a new
+formulation. For a real $4\times2$ matrix $U$ with $U^\top U=I_2$, define
+\[
+ T_{\R}^2=\sup_U\ \min_{J:\det U_J\ne0}\|U_J^{-1}\|_F^2.
+\]
+The projector boundary game in Section~3 is the real
+$t_F(2,2,4)^2$ selection function of Kozyrev--Osinsky \cite[eq.~(1)]{kospectral}.
+Osinsky's thesis gives the complex-field formulation in Definition~2.4
+\cite{osinskythesis}. The limiting regularization mechanism is also prior
+work: see its Theorem~2.21 and Kozyrev--Osinsky \cite[Remark~1 and
+Proposition~1]{kozyrev}, which credit Osinsky's 2023 article \cite{osinsky2023}.
+We do not claim the formulation, limiting mechanism, real Pl\"ucker relation
+or volume-sampling expectation as original.
+
+General inverse-Frobenius selection bounds give $T_{\R}^2\le6$
+\cite{avron,kozyrev,warmuth}. The real four-row spectral theorem
+\cite{nesterenko} implies the closer bound $T_{\R}^2\le16/3$: a selected
+projector block has eigenvalues $\alpha\ge\beta\ge1/4$, while the complementary
+block has eigenvalues $1-\alpha,1-\beta$. If $\beta\le1/2$, the smaller of their
+inverse traces is at most $1/[\beta(1-\beta)]\le16/3$; the two expressions
+cross at $\alpha=1-\beta$. If $\beta\ge1/2$, the first trace is at most four.
+This still leaves a strict gap above $3+\sqrt5$.
+
+The equality designs for the spectral problem \cite{nesterenkoeq} need not
+optimize inverse Frobenius norm. Their four-row equality frame has squared
+minors $3/16$ four times, $1/4$ once, and zero once; its smallest finite
+inverse trace is five. Our displayed extremal frame belongs to Sun's
+three-block family \cite[eq.~(8)]{sun}, with block sizes $(1,1,2)$, up to
+row permutation and an orthogonal change of its two-column basis. Sun studies
+the spectral-norm objective. His eq.~(11), specialized to squared block
+weights $(\alpha,\alpha,1-2\alpha)$, gives finite inverse-Frobenius payoffs
+\[
+ \frac{2-2\alpha}{1-2\alpha},\qquad \frac2\alpha.
+\]
+At $\alpha=(3-\sqrt5)/2$ they coincide at $3+\sqrt5$, supplying the lower
+bound from that published family. We do not claim originality of the
+extremal construction. This computation does not prove a global upper bound
+over all real frames or classify all Frobenius equality cases. Sun's
+Proposition~4.2, eq.~(12), concerns a distinct spectral selection criterion.
+
+Complex equiangular four-frames have all six inverse traces equal to six,
+so the field restriction matters. The proposed contribution is the matching
+global bound $T_{\R}^2=3+\sqrt5$ and its complete equality classification,
+the strict comparison for every positive four-spectrum, and the spectral
+and normalized plane rigidity results.
+To the best of our knowledge, the sharp comparison and associated rigidity results established here have not previously appeared in the literature.
+
+\section{A protecting orientation}
+Set $L=K^{-1}$ and, for a pair $J$, define
+\[
+B_J(L)=\Tr\bigl((L_{J,J})^{-1}\bigr).
+\]
+Block inversion gives $R_I(K)=B_{I^c}(L)$. This distinguishes the selected
+pair from the complementary inverse block throughout the proof.
+
+Order the inverse eigenvalues as $0<a\le b\le c\le d$, and set
+$S=a+b+c+d$, $P=e_2(a,b,c,d)$. Then $y_2=3S/P$. Define
+\[
+h=\frac{3-\sqrt5}{2},\qquad h^2=3h-1,\qquad\theta=\frac{hP}{S}.
+\]
+Thus $\cs y_2=1/\theta$. For $0\le x\le1/2$, let
+\[
+W_x=\begin{pmatrix}
+\sqrt{1/2-x}&0&\sqrt x&1/\sqrt2\\
+-\sqrt x&1/\sqrt2&\sqrt{1/2-x}&0\\
+\sqrt{1/2-x}&0&\sqrt x&-1/\sqrt2\\
+\sqrt x&1/\sqrt2&-\sqrt{1/2-x}&0
+\end{pmatrix}.
+\]
+Its columns are orthonormal. For $L=W_x\diag(a,b,c,d)W_x^\top$, direct
+two-by-two inversion gives
+\begin{align}
+B_{13}(L)&=f_1(x)=\frac1d+\frac1{a+2x(c-a)},\label{eq:f1}\\
+B_{24}(L)&=f_2(x)=\frac1b+\frac1{c-2x(c-a)},\label{eq:f2}\\
+B_{12}(L)=B_{14}(L)=B_{23}(L)=B_{34}(L)&=f_c(x)=\frac S{2H(x)},\label{eq:fc}
+\end{align}
+where
+\[
+H(x)=\frac{(a+d)(b+c)}4+\frac{x(c-a)(b-d)}2.
+\]
+The first level decreases in $x$; the others are nondecreasing.
+When $c>a$, choose
+\begin{equation}\label{eq:parameter}
+u_0=\frac{\theta d}{d-\theta},\quad u=\min(c,u_0),\quad
+x=\frac{u-a}{2(c-a)}.
+\end{equation}
+
+\begin{lemma}[Exact polynomial certificate]\label{lem:certificate}
+The parameter in \eqref{eq:parameter} is well defined and belongs to
+$[0,1/2]$. All three payoff levels are at least $1/\theta$.
+For positive $a$, the non-balancing margins used below are strict.
+\end{lemma}
+\begin{proof}
+Put $a=t$, $b=t+p$, $c=t+p+q$, $d=t+p+q+r$, where
+$t>0$ and $p,q,r\ge0$. The polynomials
+\begin{align*}
+G_0&=dS-hP,\\
+G_1&=hP(a+b)-abS,\\
+G_2&=hP[d(a+2b+c)+b(a+c)]-bd(a+c)S-h^2P^2,\\
+G_3&=[(2h-1)P+b(a+c)](dS-hP)+(d-b)hPd,\\
+G_4&=2hP-(a+b)(c+d)
+\end{align*}
+have respectively $10,14,31,33,9$ nonzero monomials, each with a nonnegative
+\emph{real} coefficient in $\mathbb Q(\sqrt5)$. This does not mean that the
+two rational coordinates of a coefficient are separately nonnegative.
+Their expansions and exact signs are supplied in Appendix~\ref{app:coeff}.
+Each $G_i$ has a positive pure-$t$ coefficient.
+
+The remaining feasibility expression $hP(a+d)-adS$ has one negative
+coefficient, that of $t^2r$. Its full $p=q=0$ slice is
+\[
+t\left[4h^2t^2+(4h^2-1)tr+h^2r^2\right].
+\]
+The quadratic is positive: its leading coefficient is positive and its
+discriminant is $1-8h^2<0$. All remaining coefficients are nonnegative.
+Consequently $d>\theta$ and $u_0\ge a$; indeed $u_0>a$ for $a>0$.
+This proves admissibility of $x$.
+
+If $u=u_0\le c$, then $f_1=1/\theta$, and the exact identities are
+\begin{align*}
+ f_2-\frac1\theta&=\frac{G_2S}{hP\,b\,(a+c-u_0)\,G_0},\\
+ f_c-\frac1\theta&=\frac{G_3S}{4hP\,H(x)\,G_0}.
+\end{align*}
+Every denominator is positive: $a+c-u_0\ge a>0$ uses this branch condition,
+$G_0>0$, and $H(x)>0$ follows from its positive endpoint values
+$H(0)=(a+d)(b+c)/4$ and $H(1/2)=(a+b)(c+d)/4$.
+If $u=c$, the corresponding identities are
+\[
+ f_2-\frac1\theta=\frac{G_1}{habP},\qquad
+ f_c-\frac1\theta=\frac{SG_4}{h(a+b)(c+d)P}.
+\]
+Their denominators are positive, and $f_1\ge1/\theta$ follows from
+$c\le u_0$. The positive pure-$t$ coefficients make all these
+non-balancing margins strict.
+\end{proof}
+
+\begin{proof}[Strict lower bound in Theorem~\ref{thm:main}]
+For $c>a$, Lemma~\ref{lem:certificate} provides an orientation with every
+residual at least $\cs y_2$. In the interior branch, $f_1=\cs y_2$ and
+the other levels are strictly larger. Since $x>0$, decreasing $x$ slightly
+raises $f_1$ and preserves those strict margins. The same argument applies
+when $u_0=c$; when $u_0>c$, all endpoint margins are already strict.
+
+If $c=a$, then $a=b=c$. Use an orthogonal matrix whose exceptional
+$d$-eigenvector has four coordinates of absolute value $1/2$. Every
+two-by-two principal block of $L$ has eigenvalues $a$ and $(a+d)/2$.
+Thus every residual equals
+\[
+\frac1a+\frac2{a+d}=\frac{3a+d}{a(a+d)}=y_2>\cs y_2.
+\]
+This also covers the flat case and proves strictness for every positive
+spectrum.
+\end{proof}
+
+\section{Sharpness from a projector boundary game}
+\begin{lemma}[Weighted complementary products]\label{lem:weighted}
+Let $M_i\ge m_i\ge0$ for $i=1,2,3$, with $\sum_i(M_i+m_i)=1$.
+Suppose, after relabeling,
+$\sqrt{M_3m_3}=\sqrt{M_1m_1}+\sqrt{M_2m_2}$.
+For $u,w>0$ with $2u>w$,
+\[
+\max_i\{uM_i+(w-u)m_i\}\ge\frac{uw}{4u+w}.
+\]
+Equality occurs, up to pair permutation, at two balanced pairs $(z,z)$ and
+one pair $(\eta,0)$, where $z=u/(4u+w)$ and $\eta=w/(4u+w)$.
+\end{lemma}
+\begin{proof}
+Write $A_i=\sqrt{M_i m_i}$ and let
+$H=\max_i[uM_i+(w-u)m_i]>0$. For each pair, $m_i\le A_i$ and
+$2A_i\le M_i+m_i$. The identity
+\[
+uM_i+(w-u)m_i-wA_i
+=u(M_i+m_i-2A_i)+(2u-w)(A_i-m_i)\ge0
+\]
+gives $wA_i\le H$. Also
+\[
+u(M_i+m_i)\le H+(2u-w)A_i.
+\]
+Use $A_3=A_1+A_2$ and sum these three inequalities:
+\[
+u\le3H+2(2u-w)A_3
+\le3H+\frac{2(2u-w)H}{w}
+=\frac{(4u+w)H}{w}.
+\]
+This proves the bound, even when $w-u<0$.
+
+At equality every intervening nonnegative slack vanishes. Hence every cost
+equals $H$, every $m_i=A_i$, and $wA_3=H$. The equation $m_i=A_i$ implies
+either $m_i=0$ or $M_i=m_i$. Pair~3 is balanced since $A_3>0$.
+A balanced pair has $A_i=H/w$, while a zero-root pair has
+$(M_i,m_i)=(H/u,0)$. Thus $A_1+A_2=A_3$ forces exactly one of pairs~1,2
+to be balanced and the other to have zero smaller entry. Substituting
+$H=uw/(4u+w)$ gives the stated $z,\eta$. Conversely those three pairs
+have total mass one, satisfy the root relation and all have cost $H$.
+This elementary proof and its equality-necessity steps are included in the
+Lean supplement.
+\end{proof}
+
+Let $Q=UU^\top$ be a real rank-two orthogonal projector, $U^\top U=I_2$.
+For a pair $J$, write $q_J=\det Q_{J,J}=\Delta_J^2$. Cauchy--Binet and
+the real Pl\"ucker relation give
+\[
+\sum_Jq_J=1,\qquad
+\Delta_{12}\Delta_{34}-\Delta_{13}\Delta_{24}
+ +\Delta_{14}\Delta_{23}=0.
+\]
+Since $Q_{ii}=\sum_{j\ne i}q_{ij}$, summing over $J$ gives
+$\Tr Q_{J,J}=1+q_J-q_{J^c}$. Thus for $q_J>0$,
+\begin{equation}\label{eq:projector-payoff}
+\Tr(Q_{J,J}^{-1})=\frac{1+q_J-q_{J^c}}{q_J}.
+\end{equation}
+For singular blocks assign infinite payoff, and let $B(Q)$ be the minimum
+over the remaining finite payoffs. At least one block is nonsingular.
+
+\begin{lemma}[Boundary game]\label{lem:boundary}
+\[
+\max_Q B(Q)=\gamma:=3+\sqrt5.
+\]
+Equality has the unique squared-minor orbit
+\begin{equation}\label{eq:orbit}
+(q_{12},q_{13},q_{14},q_{23},q_{24},q_{34})
+=(z,0,z,z,\eta,z),\quad z=\frac{3-\sqrt5}{4},\quad\eta=\sqrt5-2,
+\end{equation}
+up to coordinate permutations of the squared minors. At projector level
+the equality set has exactly $48$ elements and is generated from the
+displayed $Q$ by $Q\mapsto D\Pi Q\Pi^\top D$,
+where $D$ is diagonal with entries $\pm1$ and $\Pi$ is a coordinate
+permutation. Passing to $I-Q$ gives the same orbit. A change of the two-column
+orthonormal basis of $U$ does not change $Q$.
+\end{lemma}
+\begin{proof}
+Group the minors into complementary pairs $(M_i,m_i)$ with $M_i\ge m_i$.
+Their product magnitudes satisfy the hypothesis of Lemma~\ref{lem:weighted}.
+Take $u=\gamma-1$, $w=\gamma$. Then $2u>w$ and $uw/(4u+w)=1$.
+If every finite payoff exceeded $\gamma$, \eqref{eq:projector-payoff}
+would give $uM_i+m_i<1$ for every nonzero pair; the zero pairs also have
+cost below one. This contradicts the weighted lemma. Thus $B(Q)\le\gamma$.
+Equality forces the weighted equality configuration.
+
+It is realized by
+\[
+U=\begin{pmatrix}
+\sqrt{2z}&0\\\sqrt{\eta/2}&1/\sqrt2\\
+\sqrt{2z}&0\\-\sqrt{\eta/2}&1/\sqrt2
+\end{pmatrix}.
+\]
+Indeed $4z+\eta=1$, the squared minors are \eqref{eq:orbit}, and all five
+finite payoffs are $\gamma$. The remaining block is singular.
+For completeness, fixing the squared-minor pattern leaves five nonzero
+minor signs with one Pl\"ucker parity constraint. Coordinate sign changes
+act with rank three on the edges of $K_4$ minus the zero edge; reversing
+the frame orientation adds an independent common sign because this graph
+has a triangle. These actions cover all sixteen sign solutions. There is
+therefore no additional inequivalent real-plane sign family hidden by squaring.
+There are six choices of the zero edge; its complement carries $\eta$
+and the other four squared minors are $z$. Each such pattern gives eight
+projector sign patterns, so the orbit has $48$ projectors. The common
+frame-orientation sign does not change the projector.
+\end{proof}
+
+\begin{lemma}[Non-asymptotic upper bound]\label{lem:upper}
+For every ordered positive spectrum $\lambda$,
+$x_2(\lambda)\le(3+\sqrt5)\lambda_3$.
+\end{lemma}
+\begin{proof}
+For any real orientation let $Q$ be its bottom-two spectral projector.
+Then $K^{-1}\succeq\lambda_3^{-1}Q$. For each nonsingular $Q_{J,J}$,
+compression and order reversal under positive-definite inversion give
+$R_{J^c}(K)\le\lambda_3\Tr(Q_{J,J}^{-1})$. Minimize over those pairs,
+apply Lemma~\ref{lem:boundary}, then maximize over orientations.
+This bound already appears as \texttt{inverse\_orbit\_best\_upper}
+in the formal supplement; it is a consequence of the boundary theorem,
+not a separate originality claim.
+\end{proof}
+
+\begin{proof}[Sharpness in Theorem~\ref{thm:main}]
+Use $\lambda_\varepsilon=(1,1,\varepsilon,\varepsilon)$.
+Then $y_2(\lambda_\varepsilon)/\varepsilon\to6$.
+Choose maximizing orientations, which exist by compactness of $O(4)$.
+Along any convergent subsequence, $\varepsilon K^{-1}$ converges to a
+rank-two projector $Q$. For every nonsingular limiting principal block,
+\[
+\frac{R_{J^c}(K)}\varepsilon
+=\Tr\left(((\varepsilon K^{-1})_{J,J})^{-1}\right)
+\longrightarrow\Tr(Q_{J,J}^{-1}).
+\]
+Taking the minimum over those blocks bounds the limiting best-pair residual
+from above. Lemma~\ref{lem:boundary} gives
+$\limsup x_2(\lambda_\varepsilon)/\varepsilon\le\gamma$.
+The constructive lower bound gives the reverse inequality in the limit.
+Thus $x_2/y_2\to\gamma/6=\cs$.
+\end{proof}
+
+\section{Corrected asymptotic rigidity}
+\begin{theorem}[Spectral and tail-plane rigidity]\label{thm:rigidity}
+For ordered positive four-spectra,
+\[
+\frac{x_2(\lambda^{(m)})}{y_2(\lambda^{(m)})}\to\cs
+\quad\Longleftrightarrow\quad
+\frac{\lambda_3^{(m)}}{\lambda_2^{(m)}}\to0,
+\qquad\frac{\lambda_4^{(m)}}{\lambda_3^{(m)}}\to1.
+\]
+More precisely, under these spectral conditions let $K_m$ have spectrum
+$\lambda^{(m)}$, and let $Q_m$ project onto its bottom-two eigenspace.
+This plane is well defined eventually because $\lambda_2^{(m)}/\lambda_3^{(m)}
+\to\infty$. Put $Q_0=UU^\top$ for the displayed equality frame and
+$\mathcal E=\{D\Pi Q_0\Pi^\top D\}$, where $D$ and $\Pi$ range over signed
+coordinate changes and coordinate permutations. Then
+\[
+\frac{x_2(\lambda^{(m)})-\min_I R_I(K_m)}{y_2(\lambda^{(m)})}\to0
+\quad\Longleftrightarrow\quad
+\min_{Q\in\mathcal E}\|Q_m-Q\|_F\to0.
+\]
+Thus near-maximality uses normalized loss, and approach means distance to a
+finite orbit of projectors, not convergence of arbitrary chosen eigenbases.
+\end{theorem}
+\begin{proof}
+For sufficiency, put $\varepsilon=\lambda_4$. The conditions imply
+$y_2/\varepsilon\to6$ and that $\varepsilon K^{-1}$ has limiting
+eigenvalues $(0,0,1,1)$. The compactness proof of sharpness applies unchanged.
+
+For necessity, normalize the inverse spectrum by $d=1$ and pass to a
+subsequence. On every limiting face with $P>0$, use the protecting family.
+The exact nonnegative coefficient expansions give the relative-face zero loci
+\begin{align*}
+G_2=0&\iff t=p=q=0,\\
+G_3=0&\iff(t=p=r=0)\text{ or }(t=p=q=0),\\
+G_1=0&\iff t=p=0,\qquad
+G_4=0\iff t=p=q=0.
+\end{align*}
+These are obtained by checking which monomial supports survive on each of
+the fifteen nonempty relative gap faces. When both interior margins are
+strict, a small decrease of $x$ yields a uniform strict improvement over
+$\cs$. In the endpoint branch, its apparent positive-$P$ zero face
+$t=p=0$ is impossible: there
+\[
+hP(c+d)-cdS=(h-1)cd(c+d)<0,
+\]
+whereas $u_0\ge c$ would require the opposite sign. The only remaining
+positive-$P$ equality face is $(a,b,c,d)=(0,0,1,1)$ up to scaling.
+
+Here uniform improvement at a singular boundary is justified using
+the cleared inequalities, rather than dividing by a vanishing $b$ or block
+determinant. On a positive-$P$ limiting face, $S,\theta$ are positive and
+finite. The chosen $u=\min(c,u_0)>0$ varies continuously when $c>a$.
+Strict $G_2,G_3$ margins remain strict after a small fixed decrease of the
+parameter; a singular limiting block has divergent inverse trace and hence
+cannot spoil that margin. Inverse trace extends continuously to infinity
+as a positive block becomes singular. The finite minimum is controlled by
+the nonsingular blocks, at least one of which exists. If the limiting
+$c=a>0$, the flat exceptional eigenvector construction has ratio one and
+continues to protect nearby positive spectra. The case $c=a=0$ belongs to
+the separate $P=0$ limit. Thus each noncritical positive-$P$ limit has a
+neighborhood with a fixed strict normalized improvement; compactness then
+excludes convergence to $\cs$ there. No continuity of the unbounded original
+matrix $K$ is being assumed.
+
+The sole inverse-projective point with $P=0$ is $(0,0,0,1)$. To exclude it,
+put $s=a+b+c$ and choose
+$x=(s/3-a)/(2(c-a))$ when $c>a$. Then
+\[
+f_1=1/d+3/s,\quad f_2\ge6/s,\quad
+\frac{f_c}{y_2}=\frac{2(ds+ab+ac+bc)}{2ds+3ac+sb}\ge1.
+\]
+The last inequality has numerator-minus-denominator $(c-b)(b-a)\ge0$.
+Moreover
+\[
+\frac{f_1}{y_2}
+=\frac{(3+s/d)(1+(ab+ac+bc)/(ds))}{3(1+s/d)}\to1
+\]
+uniformly as $s/d\to0$. Hence $x_2/y_2\to1$, not $\cs$.
+If $c=a$, the one-exceptional construction already gives equality with
+$y_2$. Therefore the inverse spectrum must approach $(0,0,1,1)$, which
+is exactly the two spectral ratio conditions in the statement.
+
+Finally, for near-maximizing orientations, every scaled inverse limit $Q$
+must satisfy $B(Q)\ge\gamma$; Lemma~\ref{lem:boundary} forces equality
+and \eqref{eq:orbit}. Conversely, if the tail planes approach this orbit,
+the five nonsingular block payoffs tend to $\gamma$, while the singular
+block payoff diverges. Their minimum therefore tends to $\gamma$.
+\end{proof}
+
+\paragraph{An explicit uniform escape bound.}
+The formal supplement supplies a quantitative version of the necessity
+argument. Put $A=\lambda_2/\lambda_1$, $B=\lambda_3/\lambda_2$,
+$C=\lambda_4/\lambda_3$, all in $(0,1]$, and define
+\begin{align*}
+ S_c&=1+C(1+B+AB),\\
+ T_c&=1+B+AB+C(B+AB+AB^2),\quad D_c=S_c-hCT_c,\\
+ G_c&=[(2h-1)T_c+BC(AB+1)]D_c+(1-BC)hT_c,\\
+ \delta&=\min\{10^{-4}/200,\ G_c/100\}.
+\end{align*}
+The already formalized theorem \texttt{original\_spectral\_escape} states
+\begin{equation}\label{eq:escape}
+ \frac{x_2(\lambda)}{y_2(\lambda)}\ge\cs+\frac{\delta}{400}.
+\end{equation}
+Here $G_c$ extends polynomially to the closed cube, including $C=0$.
+The coefficient certificates imply
+\[
+ G_c\ge h^2(1-C)^3,\qquad G_c\ge B^4C^3/16.
+\]
+Consequently $G_c=0$ only when $B=0,C=1$, and it vanishes there for
+every $A$. For $0<\epsilon\le1/2$, if $B\ge\epsilon$ or
+$1-C\ge\epsilon$, then
+$G_c\ge\min\{h^2\epsilon^3,\epsilon^4/128\}>0$.
+Equation~\eqref{eq:escape} therefore gives a uniform positive separation
+from $\cs$ off any such neighborhood, even near singular spectral faces.
+It supplies the neighbourhood margin used in the compactness proof.
+
+For clarity on its algebraic origin, rescale the inverse spectrum to
+$(ABC,BC,C,1)$. The protecting parameter can be chosen as
+$u=C\min\{1,hT_c/D_c-\delta\}$. The closed-cone certificates give
+uniform lower bounds $10^{-4}$ for the four rescaled certificate
+polynomials. Decreasing the balancing parameter by at most $\delta$
+leaves their second and third cleared margins at least
+$10^{-4}/8$ and $24\delta$, while the first margin is at least $\delta$.
+The three normalized reciprocal payoffs are then at most
+$3h-\delta/100$. Since $\cs(3h)=1$, inversion gives
+\eqref{eq:escape}. A full scalar account, with each denominator and
+margin identity, is in the accompanying \texttt{proofs/quantitative\_escape.md};
+the same inequalities are proved in
+\texttt{SpectralNecessity.lean} and \texttt{UniformCertificates.lean}.
+
+\paragraph{Why trace normalization is insufficient.}
+The family $(1,t,t^2,t^2)$ is asymptotically sharp but its trace-normalized
+limit is $(1,0,0,0)$. A description requiring two positive surviving
+eigenvalues after trace normalization would be false. Relative scales are
+essential.
+
+\section{Interpretation and review limits}
+The theorem concerns a worst orientation followed by a best pair. For the
+diagonal matrix with spectrum $(1,1,\varepsilon,\varepsilon)$, the best-pair
+ratio is
+\[
+\frac{2\varepsilon}{y_2}=
+\frac{1+4\varepsilon+\varepsilon^2}{3(1+\varepsilon)}\to\frac13.
+\]
+Thus a claim that every matrix has best-pair residual at least $\cs y_2$
+would be false. The reciprocal $1/\cs=(9-3\sqrt5)/2$ is not a universal
+per-matrix approximation factor for volume sampling.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=0.94\textwidth]{../figures/academic_figure.pdf}
+\caption{Real $4\times4$ Gram matrices, two-column selection.
+The fixed limiting-extremal plane is one of the $48$ auxiliary maximizers,
+not asserted to optimize at finite $\varepsilon$. Its ratio is a lower bound
+for $x_2/y_2$ and stays strictly above $\cs$; the logarithmic inset resolves
+the gap. The diagonal control has the same spectrum. The auxiliary upper
+bound proves sharpness only as $\varepsilon\downarrow0$.}
+\end{figure}
+
+\section{Verification, limitations and AI involvement}
+The source supplement formalizes the original sampling probabilities and
+expectation, the strict universal comparison, the exact unattained infimum,
+the matching limiting family, existence of a maximizing orientation for
+each positive spectrum, the real frame maximum and complete equality
+classification, necessary and sufficient spectral sharpness, and both
+directions of normalized tail-plane rigidity with Frobenius distance.
+Its $286$ audited public proof declarations include supporting lemmas, not $286$
+discoveries. The reported foundational axioms are propositional
+extensionality, classical choice and quotient soundness.
+
+The formal boundary statements quantify over orthonormal $4\times2$
+frames. The abstract-projector formulation uses the conventional spectral
+theorem to represent a rank-two orthogonal projector as $UU^\top$; that
+representation is outside the formal declarations. The ancillary identity
+that $Q_0$ and $I-Q_0$ generate the same orbit, and the orbit cardinality
+$48$, were checked by exact computation and conventional reasoning, rather
+than a dedicated Lean declaration. These ancillary facts are not
+dependencies of the central matrix comparison or rigidity theorems.
+
+An independent cross-model review by Anthropic Claude rebuilt the pinned
+Lean~4.30.0 and Mathlib dependency environment from source, completed
+$2686$ build jobs, re-audited all $286$ declarations, compiled independently
+written central restatements, and replayed the whole dependency closure
+using \texttt{leanchecker}. That replay uses the same Lean kernel
+implementation. \input{checker-status.tex}
+Formal verification establishes correctness within the stated definitions
+and foundations; it does not establish scholarly priority.
+
+From the repository root, install \texttt{requirements-core.txt} and run
+\texttt{python verify.py}. From \texttt{lean/}, install the pinned toolchain,
+obtain the public pinned dependencies, run \texttt{lake build}, and run
+\texttt{lake env lean PriceOfChoosingTwo/Audit.lean}. The README gives
+figure, manuscript and separate-checker instructions. Exact coefficient
+and boundary controls are distinguished from numerical evidence; no finite
+experiment is used as a universal proof. No exact optimized finite-spectrum formula is claimed.
+
+This research was conducted through AI systems under human editorial
+direction at The Blank Beyond. OpenAI Codex was used for investigation,
+discovery, proof development, exact and numerical verification, Lean
+formalization and manuscript preparation. Anthropic Claude conducted the
+independent blind and comprehensive mathematical reviews.
+
+\appendix
+\section{Exact coefficient certificate}\label{app:coeff}
+Each row below gives a monomial in $t,p,q,r$ and its coefficient
+$A+B\sqrt5$. The coefficients are exact rationals in that basis; their
+\emph{real signs} are checked by rational squared comparisons. The sole
+negative coefficient in the feasibility expression is treated by the positive
+quadratic in Lemma~\ref{lem:certificate}. Machine-readable expansions and a separately implemented Python (SymPy)
+coefficient script accompany the manuscript.
+\Needspace{8\baselineskip}
+\subsection*{$G_0=dS-hP$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$r^{2}$ & $1$ & $+$\\
+$qr$ & $\frac{3}{2}+\frac{1}{2}\sqrt5$ & $+$\\
+$q^{2}$ & $\frac{1}{2}+\frac{1}{2}\sqrt5$ & $+$\\
+$pr$ & $1+\sqrt5$ & $+$\\
+$pq$ & $-1+2\sqrt5$ & $+$\\
+$p^{2}$ & $\frac{-3}{2}+\frac{3}{2}\sqrt5$ & $+$\\
+$tr$ & $\frac{1}{2}+\frac{3}{2}\sqrt5$ & $+$\\
+$tq$ & $-3+3\sqrt5$ & $+$\\
+$tp$ & $\frac{-13}{2}+\frac{9}{2}\sqrt5$ & $+$\\
+$t^{2}$ & $-5+3\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+\Needspace{8\baselineskip}
+\subsection*{$hP(a+d)-adS$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$qr^{2}$ & $\frac{3}{2}-\frac{1}{2}\sqrt5$ & $+$\\
+$q^{2}r$ & $3-\sqrt5$ & $+$\\
+$q^{3}$ & $\frac{3}{2}-\frac{1}{2}\sqrt5$ & $+$\\
+$pr^{2}$ & $3-\sqrt5$ & $+$\\
+$pqr$ & $\frac{21}{2}-\frac{7}{2}\sqrt5$ & $+$\\
+$pq^{2}$ & $\frac{15}{2}-\frac{5}{2}\sqrt5$ & $+$\\
+$p^{2}r$ & $\frac{15}{2}-\frac{5}{2}\sqrt5$ & $+$\\
+$p^{2}q$ & $\frac{21}{2}-\frac{7}{2}\sqrt5$ & $+$\\
+$p^{3}$ & $\frac{9}{2}-\frac{3}{2}\sqrt5$ & $+$\\
+$tr^{2}$ & $\frac{7}{2}-\frac{3}{2}\sqrt5$ & $+$\\
+$tqr$ & $\frac{27}{2}-\frac{11}{2}\sqrt5$ & $+$\\
+$tq^{2}$ & $10-4\sqrt5$ & $+$\\
+$tpr$ & $20-8\sqrt5$ & $+$\\
+$tpq$ & $\frac{59}{2}-\frac{23}{2}\sqrt5$ & $+$\\
+$tp^{2}$ & $\frac{39}{2}-\frac{15}{2}\sqrt5$ & $+$\\
+$t^{2}r$ & $13-6\sqrt5$ & $-$\\
+$t^{2}q$ & $21-9\sqrt5$ & $+$\\
+$t^{2}p$ & $29-12\sqrt5$ & $+$\\
+$t^{3}$ & $14-6\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+\Needspace{8\baselineskip}
+\subsection*{$G_1$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$pqr$ & $\frac{3}{2}-\frac{1}{2}\sqrt5$ & $+$\\
+$pq^{2}$ & $\frac{3}{2}-\frac{1}{2}\sqrt5$ & $+$\\
+$p^{2}r$ & $3-\sqrt5$ & $+$\\
+$p^{2}q$ & $6-2\sqrt5$ & $+$\\
+$p^{3}$ & $\frac{9}{2}-\frac{3}{2}\sqrt5$ & $+$\\
+$tqr$ & $3-\sqrt5$ & $+$\\
+$tq^{2}$ & $3-\sqrt5$ & $+$\\
+$tpr$ & $\frac{19}{2}-\frac{7}{2}\sqrt5$ & $+$\\
+$tpq$ & $19-7\sqrt5$ & $+$\\
+$tp^{2}$ & $\frac{39}{2}-\frac{15}{2}\sqrt5$ & $+$\\
+$t^{2}r$ & $8-3\sqrt5$ & $+$\\
+$t^{2}q$ & $16-6\sqrt5$ & $+$\\
+$t^{2}p$ & $29-12\sqrt5$ & $+$\\
+$t^{3}$ & $14-6\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+\Needspace{8\baselineskip}
+\subsection*{$G_2$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$q^{2}r^{2}$ & $-2+\sqrt5$ & $+$\\
+$q^{3}r$ & $-4+2\sqrt5$ & $+$\\
+$q^{4}$ & $-2+\sqrt5$ & $+$\\
+$pqr^{2}$ & $\frac{-15}{2}+\frac{7}{2}\sqrt5$ & $+$\\
+$pq^{2}r$ & $-24+11\sqrt5$ & $+$\\
+$pq^{3}$ & $\frac{-33}{2}+\frac{15}{2}\sqrt5$ & $+$\\
+$p^{2}r^{2}$ & $-6+3\sqrt5$ & $+$\\
+$p^{2}qr$ & $\frac{-81}{2}+\frac{37}{2}\sqrt5$ & $+$\\
+$p^{2}q^{2}$ & $\frac{-87}{2}+\frac{39}{2}\sqrt5$ & $+$\\
+$p^{3}r$ & $\frac{-41}{2}+\frac{19}{2}\sqrt5$ & $+$\\
+$p^{3}q$ & $\frac{-91}{2}+\frac{41}{2}\sqrt5$ & $+$\\
+$p^{4}$ & $\frac{-33}{2}+\frac{15}{2}\sqrt5$ & $+$\\
+$tqr^{2}$ & $\frac{-23}{2}+\frac{11}{2}\sqrt5$ & $+$\\
+$tq^{2}r$ & $\frac{-75}{2}+\frac{35}{2}\sqrt5$ & $+$\\
+$tq^{3}$ & $-26+12\sqrt5$ & $+$\\
+$tpr^{2}$ & $\frac{-39}{2}+\frac{19}{2}\sqrt5$ & $+$\\
+$tpqr$ & $-129+59\sqrt5$ & $+$\\
+$tpq^{2}$ & $\frac{-277}{2}+\frac{125}{2}\sqrt5$ & $+$\\
+$tp^{2}r$ & $\frac{-199}{2}+\frac{91}{2}\sqrt5$ & $+$\\
+$tp^{2}q$ & $\frac{-437}{2}+\frac{197}{2}\sqrt5$ & $+$\\
+$tp^{3}$ & $-106+48\sqrt5$ & $+$\\
+$t^{2}r^{2}$ & $\frac{-31}{2}+\frac{15}{2}\sqrt5$ & $+$\\
+$t^{2}qr$ & $-98+45\sqrt5$ & $+$\\
+$t^{2}q^{2}$ & $-106+48\sqrt5$ & $+$\\
+$t^{2}pr$ & $-152+69\sqrt5$ & $+$\\
+$t^{2}pq$ & $-333+150\sqrt5$ & $+$\\
+$t^{2}p^{2}$ & $\frac{-485}{2}+\frac{219}{2}\sqrt5$ & $+$\\
+$t^{3}r$ & $-73+33\sqrt5$ & $+$\\
+$t^{3}q$ & $-160+72\sqrt5$ & $+$\\
+$t^{3}p$ & $-233+105\sqrt5$ & $+$\\
+$t^{4}$ & $-80+36\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+\Needspace{8\baselineskip}
+\subsection*{$G_3$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$qr^{3}$ & $\frac{7}{2}-\frac{3}{2}\sqrt5$ & $+$\\
+$q^{2}r^{2}$ & $7-3\sqrt5$ & $+$\\
+$q^{3}r$ & $\frac{7}{2}-\frac{3}{2}\sqrt5$ & $+$\\
+$pr^{3}$ & $7-3\sqrt5$ & $+$\\
+$pqr^{2}$ & $\frac{41}{2}-\frac{17}{2}\sqrt5$ & $+$\\
+$pq^{2}r$ & $\frac{7}{2}-\frac{1}{2}\sqrt5$ & $+$\\
+$pq^{3}$ & $-10+5\sqrt5$ & $+$\\
+$p^{2}r^{2}$ & $\frac{17}{2}-\frac{7}{2}\sqrt5$ & $+$\\
+$p^{2}qr$ & $\frac{-49}{2}+\frac{25}{2}\sqrt5$ & $+$\\
+$p^{2}q^{2}$ & $-53+25\sqrt5$ & $+$\\
+$p^{3}r$ & $\frac{-49}{2}+\frac{23}{2}\sqrt5$ & $+$\\
+$p^{3}q$ & $-76+35\sqrt5$ & $+$\\
+$p^{4}$ & $-33+15\sqrt5$ & $+$\\
+$tr^{3}$ & $\frac{21}{2}-\frac{9}{2}\sqrt5$ & $+$\\
+$tqr^{2}$ & $\frac{55}{2}-\frac{23}{2}\sqrt5$ & $+$\\
+$tq^{2}r$ & $-2+2\sqrt5$ & $+$\\
+$tq^{3}$ & $-19+9\sqrt5$ & $+$\\
+$tpr^{2}$ & $20-8\sqrt5$ & $+$\\
+$tpqr$ & $\frac{-195}{2}+\frac{95}{2}\sqrt5$ & $+$\\
+$tpq^{2}$ & $-179+83\sqrt5$ & $+$\\
+$tp^{2}r$ & $\frac{-255}{2}+\frac{119}{2}\sqrt5$ & $+$\\
+$tp^{2}q$ & $-372+170\sqrt5$ & $+$\\
+$tp^{3}$ & $-212+96\sqrt5$ & $+$\\
+$t^{2}r^{2}$ & $8-3\sqrt5$ & $+$\\
+$t^{2}qr$ & $-89+42\sqrt5$ & $+$\\
+$t^{2}q^{2}$ & $-144+66\sqrt5$ & $+$\\
+$t^{2}pr$ & $-207+96\sqrt5$ & $+$\\
+$t^{2}pq$ & $-574+261\sqrt5$ & $+$\\
+$t^{2}p^{2}$ & $-485+219\sqrt5$ & $+$\\
+$t^{3}r$ & $-104+48\sqrt5$ & $+$\\
+$t^{3}q$ & $-278+126\sqrt5$ & $+$\\
+$t^{3}p$ & $-466+210\sqrt5$ & $+$\\
+$t^{4}$ & $-160+72\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+\Needspace{8\baselineskip}
+\subsection*{$G_4$}
+{\small
+\begin{longtable}{lr@{\qquad}c}
+\toprule Monomial & Coefficient & Real sign\\\midrule\endhead
+$qr$ & $3-\sqrt5$ & $+$\\
+$q^{2}$ & $3-\sqrt5$ & $+$\\
+$pr$ & $5-2\sqrt5$ & $+$\\
+$pq$ & $10-4\sqrt5$ & $+$\\
+$p^{2}$ & $7-3\sqrt5$ & $+$\\
+$tr$ & $7-3\sqrt5$ & $+$\\
+$tq$ & $14-6\sqrt5$ & $+$\\
+$tp$ & $21-9\sqrt5$ & $+$\\
+$t^{2}$ & $14-6\sqrt5$ & $+$\\
+\bottomrule\end{longtable}}
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{3pt}
+\bibitem{amsel}N. Amsel et al., \emph{Linear Systems and Eigenvalue Problems:
+Open Questions from a Simons Workshop}, arXiv:2602.05394v3 (2026), Problem 4.7.
+\bibitem{deshpande}A. Deshpande, L. Rademacher, S. S. Vempala and G. Wang,
+\emph{Matrix Approximation and Projective Clustering via Volume Sampling},
+Theory of Computing 2 (2006), 225--247.
+\bibitem{guruswami}V. Guruswami and A. K. Sinop,
+\emph{Optimal Column-Based Low-Rank Matrix Reconstruction}, SODA 2012;
+arXiv:1104.1732v4.
+\bibitem{fornace}M. Fornace and M. Lindsey, \emph{Column and row subset
+selection using nuclear scores: algorithms and theory for Nystr\"om
+approximation, CUR decomposition, and graph Laplacian reduction},
+arXiv:2407.01698v2 (2024), Section~5.2.
+\bibitem{kozyrev}I. Kozyrev and A. Osinsky, \emph{Subset selection for matrices
+by volume sampling}, arXiv:2610.08576v1 (2026), Theorems~1--3 and Section~2.
+\bibitem{kospectral}I. Kozyrev and A. Osinsky,
+\emph{Subset selection for matrices in spectral norm},
+arXiv:2507.20435v1 (2025), eq.~(1).
+\bibitem{avron}H. Avron and C. Boutsidis, \emph{Faster subset selection for
+matrices and applications}, arXiv:1201.0127v4 (2013), Theorem~3.1 and Theorem~4.3.
+\bibitem{warmuth}M. Derezi\'nski and M. K. Warmuth, \emph{Reverse iterative
+volume sampling for linear regression}, JMLR~19(23) (2018), Theorem~2.6;
+arXiv:1806.01969.
+\bibitem{osinskythesis}A. I. Osinsky, \emph{Existence and construction of
+near-optimal column and cross approximations of matrices} (title translated
+from Russian), doctoral dissertation, Marchuk Institute of Numerical
+Mathematics, Russian Academy of Sciences (2025), Definition~2.4,
+Proposition~2.6 and Theorem~2.21. Public defense record and author copy:
+\url{https://dissovet.msu.ru/dissertation/3347}.
+\bibitem{osinsky2023}A. I. Osinsky, \emph{Lower Bounds for Column Matrix
+Approximations}, Computational Mathematics and Mathematical Physics~63
+(2023), 2024--2037, DOI:~\href{https://doi.org/10.1134/S0965542523110167}{10.1134/S0965542523110167}.
+
+\bibitem{nesterenko}Y. Nesterenko, \emph{Submatrices with the best-bounded
+inverses: revisiting the hypothesis}, arXiv:2303.07492v3 (2024), Section~2.
+\bibitem{nesterenkoeq}Y. Nesterenko, \emph{Submatrices with the best-bounded
+inverses: the equality criterion for $\R^{n\times2}$},
+arXiv:2604.14050v2 (2026), Proposition~1.
+\bibitem{sun}B. Sun, \emph{Selecting $2\times2$ submatrices with optimally
+bounded inverses}, arXiv:2611.34506v1 (2026), eqs.~(8), (11); Proposition~4.2, eq.~(12).
+\end{thebibliography}
+\end{document}

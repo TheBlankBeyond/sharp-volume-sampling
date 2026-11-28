@@ -1,0 +1,205 @@
+{
+  "method": "independent exact Q(sqrt(5)) face-interior evaluation; no third-party packages",
+  "faces": [
+    {
+      "active_gaps": [
+        "t"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "p"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "q"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "zero",
+      "F2_endpoint": "zero",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "r"
+      ],
+      "F2_interior": "zero",
+      "Fc_interior": "zero",
+      "F2_endpoint": "zero",
+      "Fc_endpoint": "zero"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "p"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "q"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "p",
+        "q"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "p",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "q",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "zero",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "p",
+        "q"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "p",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "q",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "p",
+        "q",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    },
+    {
+      "active_gaps": [
+        "t",
+        "p",
+        "q",
+        "r"
+      ],
+      "F2_interior": "positive",
+      "Fc_interior": "positive",
+      "F2_endpoint": "positive",
+      "Fc_endpoint": "positive"
+    }
+  ],
+  "zero_loci": {
+    "F2_interior": [
+      [
+        "r"
+      ]
+    ],
+    "Fc_interior": [
+      [
+        "q"
+      ],
+      [
+        "r"
+      ]
+    ],
+    "F2_endpoint": [
+      [
+        "q"
+      ],
+      [
+        "r"
+      ],
+      [
+        "q",
+        "r"
+      ]
+    ],
+    "Fc_endpoint": [
+      [
+        "r"
+      ]
+    ]
+  },
+  "counterexample_e2_coefficients": [
+    0,
+    1,
+    2,
+    2,
+    1
+  ],
+  "counterexample_e3_coefficients": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    1
+  ],
+  "counterexample_y2_over_t2_limit": "6"
+}

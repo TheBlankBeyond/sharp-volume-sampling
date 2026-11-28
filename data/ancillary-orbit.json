@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact algebraic number field; no tolerance",
+  "orbit_cardinality": 48,
+  "finite_payoffs": 5,
+  "singular_pair_1_based": [
+    1,
+    3
+  ],
+  "complement_witness_permutation_0_based": [
+    1,
+    0,
+    3,
+    2
+  ],
+  "complement_witness_signs": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "scope": "Ancillary exact finite certificate, not a Lean proof or global maximization certificate"
+}

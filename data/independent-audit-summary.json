@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": 712,
+  "polynomial_term_counts": {
+    "d_minus_theta": 10,
+    "feasible_lower": 19,
+    "endpoint_f2": 14,
+    "interior_f2": 31,
+    "interior_fc": 33,
+    "endpoint_fc": 9
+  },
+  "matrix_cases": 94,
+  "decimal_precision": 100,
+  "elapsed_seconds": 0.11872730001050513,
+  "python": "3.12.14",
+  "code_sha256": "a6a34e09f346e79a074951f48c37bfbd6ca8035fa16306d2302b08c41c8649dd",
+  "limitations": "Exact polynomial identities plus finite matrix controls; complete theorem relies on analytic weighted lemma, compactness and branch arguments. Same AI project, no external or formal-kernel proof certification."
+}

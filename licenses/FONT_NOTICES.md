@@ -1,0 +1,5 @@
+# Embedded and outlined font notices
+
+The figures embed or outline subsets of DejaVu Sans/Serif/Mono and STIX General from Matplotlib. Their original complete notices are LICENSE_DEJAVU.txt and LICENSE_STIX.txt. They retain their own terms and are not relicensed by the project MIT/CC BY notices. Font subset names are not personal user identifiers.
+
+The manuscript also uses Latin Modern, Computer Modern and AMS fonts supplied by the TeX distribution. Latin Modern is by Bogusław Jackowski and Janusz M. Nowacki, based on Donald Knuth's Computer Modern, under the GUST Font License: https://ctan.org/tex-archive/fonts/lm. The AMS Type1 distribution uses the SIL Open Font License: https://ctan.org/tex-archive/fonts/amsfonts. CTAN documents the Computer Modern source terms and the outline distributions: https://ctan.org/tex-archive/fonts/cm. Applicable retrieved license texts are included alongside these notices. These are embedded document subsets, not a separately distributed full font family. No font ownership is claimed by The Blank Beyond.

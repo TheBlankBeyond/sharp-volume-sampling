@@ -1,0 +1,10 @@
+A separately implemented Rust checker, nanoda 0.4.32, also accepted all
+286 exported project declarations and their complete transitive proof
+dependency closure (41,260 declarations) with exit code zero. The exporter
+is pinned to Lean 4.30.0. Only the same three foundational axioms were
+permitted; no compiler-trust or custom mathematical axiom was allowed.
+The Nat and String kernel extensions were enabled in the checker.
+Export hashes, exact versions, source dependencies and reproduction
+commands accompany the supplement. This is an independent implementation
+check of the formal proof terms, not a proof of statement equivalence or
+priority.

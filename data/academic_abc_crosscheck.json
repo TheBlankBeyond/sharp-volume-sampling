@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "P_equals_C_T",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "F_over_C_at_C0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "F_over_C_min_C0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G1_scaled_formula",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G1_at_C0_B1",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G4_over_C_at_C0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G4_C0_min",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G3_over_C_at_C0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "G3_over_C_at_B0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Z1_is_reciprocal_normalized_payoff",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Z2_is_reciprocal_normalized_payoff",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Zc_is_reciprocal_normalized_payoff",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Z1_target_U0",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Z2_U0_margin_scaled",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Zc_U0_margin_scaled",
+      "pass": true,
+      "residual": "0"
+    },
+    {
+      "name": "Zc_endpoint_margin_scaled",
+      "pass": true,
+      "residual": "0"
+    }
+  ],
+  "check_count": 16,
+  "code_sha256": "37d40c10a037edf3b6ffa2f9e112174a9c9ce31eb5b235944d6d6bf4644f4235",
+  "scope": "Post-read crosscheck of report05 compactification interfaces; no new theorem or external verification."
+}

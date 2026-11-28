@@ -1,0 +1,20 @@
+{
+  "roots_requested": 286,
+  "roots_found": 286,
+  "missing": [],
+  "unique_named_declarations": 41213,
+  "record_kinds": {
+    "inductive": 846,
+    "def": 8821,
+    "thm": 29765,
+    "axiom": 3,
+    "quot": 4,
+    "opaque": 31
+  },
+  "axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "dependency_scope": "Exporter recursively visits constants in types and values and complete mutual inductive groups; checker must still type-check this full closure"
+}

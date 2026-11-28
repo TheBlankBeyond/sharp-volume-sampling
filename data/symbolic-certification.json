@@ -1,0 +1,358 @@
+{
+  "status": "PASS-WITH-DISCLOSED-MUTATION-BLIND-SPOTS",
+  "sympy": "1.14.0",
+  "polynomial_comparisons": [
+    {
+      "name": "d_minus_theta",
+      "terms": 10,
+      "identity": "PASS",
+      "negative_monomials": []
+    },
+    {
+      "name": "feasible_lower",
+      "terms": 19,
+      "identity": "PASS",
+      "negative_monomials": [
+        [
+          2,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "endpoint_f2",
+      "terms": 14,
+      "identity": "PASS",
+      "negative_monomials": []
+    },
+    {
+      "name": "interior_f2",
+      "terms": 31,
+      "identity": "PASS",
+      "negative_monomials": []
+    },
+    {
+      "name": "interior_fc",
+      "terms": 33,
+      "identity": "PASS",
+      "negative_monomials": []
+    },
+    {
+      "name": "endpoint_fc",
+      "terms": 9,
+      "identity": "PASS",
+      "negative_monomials": []
+    }
+  ],
+  "face_count": 15,
+  "faces": [
+    {
+      "mask": 1,
+      "active": [
+        "t"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 2,
+      "active": [
+        "p"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 3,
+      "active": [
+        "t",
+        "p"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 4,
+      "active": [
+        "q"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "identically-zero",
+      "endpoint_f2": "identically-zero",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 5,
+      "active": [
+        "t",
+        "q"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 6,
+      "active": [
+        "p",
+        "q"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 7,
+      "active": [
+        "t",
+        "p",
+        "q"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 8,
+      "active": [
+        "r"
+      ],
+      "interior_f2": "identically-zero",
+      "interior_fc": "identically-zero",
+      "endpoint_f2": "identically-zero",
+      "endpoint_fc": "identically-zero"
+    },
+    {
+      "mask": 9,
+      "active": [
+        "t",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 10,
+      "active": [
+        "p",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 11,
+      "active": [
+        "t",
+        "p",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 12,
+      "active": [
+        "q",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "identically-zero",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 13,
+      "active": [
+        "t",
+        "q",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 14,
+      "active": [
+        "p",
+        "q",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    },
+    {
+      "mask": 15,
+      "active": [
+        "t",
+        "p",
+        "q",
+        "r"
+      ],
+      "interior_f2": "positive",
+      "interior_fc": "positive",
+      "endpoint_f2": "positive",
+      "endpoint_fc": "positive"
+    }
+  ],
+  "reference_assertions": 712,
+  "assertion_groups": {
+    "d_minus_theta": 10,
+    "endpoint_f2": 15,
+    "interior_f2": 32,
+    "interior_fc": 34,
+    "endpoint_fc": 10,
+    "single exceptional monomial": 1,
+    "quadratic leading sign": 1,
+    "quadratic discriminant": 1,
+    "interior f2 zero locus": 1,
+    "interior fc zero locus": 1,
+    "endpoint f2 zero locus": 1,
+    "endpoint fc zero locus": 1,
+    "volume mean": 94,
+    "primal versus complement": 94,
+    "protecting bound": 94,
+    "protecting parameter": 80,
+    "selected24=complement13": 80,
+    "selected13=complement24": 80,
+    "four cross levels": 80,
+    "diagonal orientation violates false universal reading": 1,
+    "multiscale counterexample convergence diagnostic": 1
+  },
+  "distinct_labels": 712,
+  "mutations": [
+    {
+      "name": "one exact coefficient changed by +1",
+      "rejected": true,
+      "scope": "certificate identity comparison",
+      "witness": "(4, 0, 0, 0)"
+    },
+    {
+      "name": "inequality direction reversed",
+      "rejected": true,
+      "scope": "coefficient-sign certificate",
+      "witness": "negative coefficients in -G2"
+    },
+    {
+      "name": "ordering hypothesis removed",
+      "rejected": true,
+      "scope": "scalar domain",
+      "witness": "a=c=100,b=d=1 are positive but unordered; G4<0"
+    },
+    {
+      "name": "weighted lemma hypothesis 2u>w removed",
+      "rejected": true,
+      "scope": "exact scalar counterexample",
+      "witness": "all M_i=1/3,m_i=0,u=1,w=3; cost1/3<3/7"
+    },
+    {
+      "name": "equality falsely requires all six blocks nonsingular",
+      "rejected": true,
+      "scope": "exact extremal witness",
+      "witness": "block13 singular at an actual boundary maximizer"
+    },
+    {
+      "name": "extremal plane perturbed but still called equality",
+      "rejected": true,
+      "scope": "exact feasible rational Givens rotation",
+      "witness": "[25*sqrt(5)/49 + 123/49, 25*sqrt(5)/49 + 123/49, 27 + 25*sqrt(5), sqrt(5) + 3, 27 + 25*sqrt(5)]"
+    },
+    {
+      "name": "real projector hypothesis replaced by complex",
+      "rejected": true,
+      "scope": "exact algebraic counterexample",
+      "witness": "all six complex projector block payoffs equal6>3+sqrt5"
+    },
+    {
+      "name": "manuscript constant replaced by 0.99",
+      "rejected": false,
+      "scope": "reference 712 suite has no manuscript input",
+      "witness": "same equations tested; theorem wording not parsed"
+    },
+    {
+      "name": "manuscript rigidity iff changed to trace-normalized rank two",
+      "rejected": false,
+      "scope": "reference 712 suite has no statement parser",
+      "witness": "the assertion suite does not audit arbitrary mathematical prose"
+    }
+  ],
+  "boundary_witness": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "q": "3/4 - sqrt(5)/4",
+      "trace": "1",
+      "payoff": "sqrt(5) + 3"
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "q": "0",
+      "trace": "3 - sqrt(5)",
+      "payoff": "None"
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "q": "3/4 - sqrt(5)/4",
+      "trace": "1",
+      "payoff": "sqrt(5) + 3"
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "q": "3/4 - sqrt(5)/4",
+      "trace": "1",
+      "payoff": "sqrt(5) + 3"
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "q": "-2 + sqrt(5)",
+      "trace": "-1 + sqrt(5)",
+      "payoff": "sqrt(5) + 3"
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "q": "3/4 - sqrt(5)/4",
+      "trace": "1",
+      "payoff": "sqrt(5) + 3"
+    }
+  ],
+  "elapsed_seconds": 9.321244399994612,
+  "limitations": "Exact symbolic subclaims and negative controls; not an automated proof of the matrix reduction, compactness or rigidity. Escaped prose mutations are retained as verification limitations."
+}

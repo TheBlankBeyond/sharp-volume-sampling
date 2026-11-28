@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "name": "coefficients-and-matrices",
+      "returncode": 0,
+      "elapsed_seconds": 0.4043161000008695
+    },
+    {
+      "name": "symbolic",
+      "returncode": 0,
+      "elapsed_seconds": 11.806794299991452
+    },
+    {
+      "name": "interfaces",
+      "returncode": 0,
+      "elapsed_seconds": 39.079232700009015
+    },
+    {
+      "name": "compact-chart",
+      "returncode": 0,
+      "elapsed_seconds": 4.125027300004149
+    },
+    {
+      "name": "rational-projectors",
+      "returncode": 0,
+      "elapsed_seconds": 0.9981668999971589
+    },
+    {
+      "name": "ordered-gaps",
+      "returncode": 0,
+      "elapsed_seconds": 0.23068009999406058
+    },
+    {
+      "name": "boundary-faces",
+      "returncode": 0,
+      "elapsed_seconds": 0.41163760000199545
+    },
+    {
+      "name": "boundary-faces-independent",
+      "returncode": 0,
+      "elapsed_seconds": 0.32229880000522826
+    }
+  ],
+  "scope": "Exact certificates and finite controls; not a substitute for universal proof or scholarly priority investigation."
+}

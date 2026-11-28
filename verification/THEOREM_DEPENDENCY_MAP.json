@@ -1,0 +1,142 @@
+{
+  "PriceOfChoosingTwo.Attainment": [
+    "PriceOfChoosingTwo.MatrixBridge",
+    "Mathlib.Topology.Instances.Matrix",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Topology.Order.Lattice",
+    "Mathlib.Topology.Instances.Real.Lemmas",
+    "Mathlib.Tactic.FunProp"
+  ],
+  "PriceOfChoosingTwo.Audit": [
+    "PriceOfChoosingTwo"
+  ],
+  "PriceOfChoosingTwo.Boundary": [
+    "PriceOfChoosingTwo.Weighted",
+    "Mathlib.Tactic.Push",
+    "PriceOfChoosingTwo.OriginalDefinitions",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "PriceOfChoosingTwo.Certificates": [
+    "PriceOfChoosingTwo.Core",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "PriceOfChoosingTwo.Core": [
+    "Mathlib.Data.Real.Sqrt",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "PriceOfChoosingTwo.FaceLoci": [
+    "PriceOfChoosingTwo.Certificates",
+    "Mathlib.Data.Finset.Powerset"
+  ],
+  "PriceOfChoosingTwo.Homogeneity": [
+    "PriceOfChoosingTwo.SpectralSufficiency"
+  ],
+  "PriceOfChoosingTwo.MatrixBridge": [
+    "PriceOfChoosingTwo.OriginalDefinitions",
+    "PriceOfChoosingTwo.Reduced",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+    "Mathlib.Data.Matrix.ColumnRowPartitioned",
+    "Mathlib.Data.Real.StarOrdered",
+    "PriceOfChoosingTwo.Boundary"
+  ],
+  "PriceOfChoosingTwo.OrbitConverse": [
+    "PriceOfChoosingTwo.OrbitGeometry",
+    "PriceOfChoosingTwo.ProjectorStability"
+  ],
+  "PriceOfChoosingTwo.OrbitGeometry": [
+    "PriceOfChoosingTwo.Boundary"
+  ],
+  "PriceOfChoosingTwo.OriginalDefinitions": [
+    "PriceOfChoosingTwo.Core",
+    "Mathlib.LinearAlgebra.Matrix.PosDef",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Order.ConditionallyCompleteLattice.Finset"
+  ],
+  "PriceOfChoosingTwo.OriginalPlaneComparison": [
+    "PriceOfChoosingTwo.PlaneStability"
+  ],
+  "PriceOfChoosingTwo.PlaneStability": [
+    "PriceOfChoosingTwo.RealizedPayoffs",
+    "Mathlib.Topology.Instances.Matrix",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Topology.Order.Lattice",
+    "Mathlib.Topology.UniformSpace.UniformApproximation",
+    "Mathlib.Topology.MetricSpace.HausdorffDistance",
+    "Mathlib.Topology.MetricSpace.Pseudo.Pi",
+    "Mathlib.Topology.UniformSpace.HeineCantor",
+    "Mathlib.Tactic.FunProp"
+  ],
+  "PriceOfChoosingTwo.ProjectorStability": [
+    "PriceOfChoosingTwo.PlaneStability",
+    "Mathlib.Analysis.Matrix.Normed"
+  ],
+  "PriceOfChoosingTwo.RealizedPayoffs": [
+    "PriceOfChoosingTwo.Homogeneity"
+  ],
+  "PriceOfChoosingTwo.Reduced": [
+    "PriceOfChoosingTwo.Certificates"
+  ],
+  "PriceOfChoosingTwo.Sampling": [
+    "PriceOfChoosingTwo.MatrixBridge"
+  ],
+  "PriceOfChoosingTwo.SignedTailPlaneRigidity": [
+    "PriceOfChoosingTwo.TailPlaneRigidity",
+    "PriceOfChoosingTwo.OrbitConverse"
+  ],
+  "PriceOfChoosingTwo.SpectralNecessity": [
+    "PriceOfChoosingTwo.MatrixBridge",
+    "PriceOfChoosingTwo.FaceLoci",
+    "PriceOfChoosingTwo.Homogeneity",
+    "PriceOfChoosingTwo.RealizedPayoffs",
+    "PriceOfChoosingTwo.UniformCertificates",
+    "PriceOfChoosingTwo.SpectralSufficiency"
+  ],
+  "PriceOfChoosingTwo.SpectralSufficiency": [
+    "PriceOfChoosingTwo.MatrixBridge",
+    "Mathlib.Analysis.Matrix.PosDef",
+    "Mathlib.Analysis.Matrix.Order"
+  ],
+  "PriceOfChoosingTwo.TailPlaneRigidity": [
+    "PriceOfChoosingTwo.OriginalPlaneComparison",
+    "PriceOfChoosingTwo.ProjectorStability"
+  ],
+  "PriceOfChoosingTwo.UniformCertificates": [
+    "PriceOfChoosingTwo.Certificates"
+  ],
+  "PriceOfChoosingTwo.Weighted": [
+    "PriceOfChoosingTwo.Core"
+  ],
+  "PriceOfChoosingTwo": [
+    "PriceOfChoosingTwo.Core",
+    "PriceOfChoosingTwo.Certificates",
+    "PriceOfChoosingTwo.Reduced",
+    "PriceOfChoosingTwo.Weighted",
+    "PriceOfChoosingTwo.OriginalDefinitions",
+    "PriceOfChoosingTwo.Boundary",
+    "PriceOfChoosingTwo.MatrixBridge",
+    "PriceOfChoosingTwo.FaceLoci",
+    "PriceOfChoosingTwo.Sampling",
+    "PriceOfChoosingTwo.UniformCertificates",
+    "PriceOfChoosingTwo.Attainment",
+    "PriceOfChoosingTwo.SpectralSufficiency",
+    "PriceOfChoosingTwo.Homogeneity",
+    "PriceOfChoosingTwo.RealizedPayoffs",
+    "PriceOfChoosingTwo.SpectralNecessity",
+    "PriceOfChoosingTwo.PlaneStability",
+    "PriceOfChoosingTwo.ProjectorStability",
+    "PriceOfChoosingTwo.OriginalPlaneComparison",
+    "PriceOfChoosingTwo.TailPlaneRigidity",
+    "PriceOfChoosingTwo.OrbitGeometry",
+    "PriceOfChoosingTwo.OrbitConverse",
+    "PriceOfChoosingTwo.SignedTailPlaneRigidity"
+  ]
+}

@@ -1,0 +1,96 @@
+theorem PriceOfChoosingTwo.sharpMatrixComparison : PriceOfChoosingTwo.SharpMatrixComparison := _
+
+theorem PriceOfChoosingTwo.sharp_constant_isGLB :
+  IsGLB PriceOfChoosingTwo.spectrumRatioSet PriceOfChoosingTwo.cStar :=
+  _
+
+theorem PriceOfChoosingTwo.sharp_constant_sInf :
+  Eq (InfSet.sInf PriceOfChoosingTwo.spectrumRatioSet) PriceOfChoosingTwo.cStar :=
+  _
+
+theorem PriceOfChoosingTwo.spectral_sharpness_iff (lam : Nat → Fin (OfNat.ofNat 4) → Real)
+  (hlam : (forall (n : Nat), PriceOfChoosingTwo.positiveOrderedSpectrum (lam n))) :
+  Iff
+    (Filter.Tendsto (fun (n : Nat) => PriceOfChoosingTwo.normalizedWorst (lam n)) Filter.atTop
+      (nhds PriceOfChoosingTwo.cStar))
+    (And
+      (Filter.Tendsto (fun (n : Nat) => HDiv.hDiv (lam n (OfNat.ofNat 2)) (lam n (OfNat.ofNat 1))) Filter.atTop
+        (nhds (OfNat.ofNat 0)))
+      (Filter.Tendsto (fun (n : Nat) => HDiv.hDiv (lam n (OfNat.ofNat 3)) (lam n (OfNat.ofNat 2))) Filter.atTop
+        (nhds (OfNat.ofNat 1)))) :=
+  _
+
+theorem PriceOfChoosingTwo.original_spectral_escape (lam : Fin (OfNat.ofNat 4) → Real)
+  (hlam : PriceOfChoosingTwo.positiveOrderedSpectrum lam) :
+  LE.le
+    (HAdd.hAdd PriceOfChoosingTwo.cStar
+      (HDiv.hDiv
+        (PriceOfChoosingTwo.chartEscapeShift (PriceOfChoosingTwo.spectralChartA lam)
+          (PriceOfChoosingTwo.spectralChartB lam) (PriceOfChoosingTwo.spectralChartC lam)) (OfNat.ofNat 400)))
+    (PriceOfChoosingTwo.normalizedWorst lam) :=
+  _
+
+theorem PriceOfChoosingTwo.original_fraction_gap_signed_orbit_rigidity (lam : Nat → Fin (OfNat.ofNat 4) → Real)
+  (hlam : (forall (n : Nat), PriceOfChoosingTwo.positiveOrderedSpectrum (lam n))) (V : Nat → PriceOfChoosingTwo.Mat4)
+  (hV : (forall (n : Nat), PriceOfChoosingTwo.realOrthogonal (V n)))
+  (hgap :
+    Filter.Tendsto (fun (n : Nat) => HDiv.hDiv (lam n (OfNat.ofNat 2)) (lam n (OfNat.ofNat 1))) Filter.atTop
+      (nhds (OfNat.ofNat 0)))
+  (htail :
+    Filter.Tendsto (fun (n : Nat) => HDiv.hDiv (lam n (OfNat.ofNat 3)) (lam n (OfNat.ofNat 2))) Filter.atTop
+      (nhds (OfNat.ofNat 1))) :
+  Iff
+    (Filter.Tendsto
+      (fun (n : Nat) =>
+      HDiv.hDiv
+        (HSub.hSub (PriceOfChoosingTwo.worstOrientationBest (lam n))
+          (PriceOfChoosingTwo.bestPair (PriceOfChoosingTwo.orbitKernel (lam n) (V n))))
+        (PriceOfChoosingTwo.classicalY (lam n))) Filter.atTop (nhds (OfNat.ofNat 0)))
+    (Filter.Tendsto
+      (fun (n : Nat) =>
+      PriceOfChoosingTwo.canonicalSignedOrbitDistance
+        (PriceOfChoosingTwo.boundaryProjector (PriceOfChoosingTwo.tailFrame (V n)))) Filter.atTop
+      (nhds (OfNat.ofNat 0))) :=
+  _
+
+theorem PriceOfChoosingTwo.boundary_game_maximum :
+  IsGreatest
+    (setOf
+      (fun (v : Real) =>
+      Exists
+        (fun (U : PriceOfChoosingTwo.BoundaryFrame) =>
+        Exists
+          (fun (hU : Eq (HMul.hMul (Matrix.transpose U) U) (OfNat.ofNat 1)) =>
+          Eq v (PriceOfChoosingTwo.boundaryGameValue U _))))) PriceOfChoosingTwo.gamma :=
+  _
+
+theorem PriceOfChoosingTwo.maximizing_frame_signed_orbit_iff (U : PriceOfChoosingTwo.BoundaryFrame)
+  (hU : Eq (HMul.hMul (Matrix.transpose U) U) (OfNat.ofNat 1)) :
+  Iff (Eq (PriceOfChoosingTwo.boundaryGameValue U _) PriceOfChoosingTwo.gamma)
+    (PriceOfChoosingTwo.SignedCoordinateOrbit (PriceOfChoosingTwo.boundaryProjector U)) :=
+  _
+
+theorem PriceOfChoosingTwo.volume_mean_classical (lam : Fin (OfNat.ofNat 4) → Real)
+  (hpos : (forall (i : Fin (OfNat.ofNat 4)), LT.lt (OfNat.ofNat 0) (lam i))) (V : PriceOfChoosingTwo.Mat4)
+  (hV : PriceOfChoosingTwo.realOrthogonal V) :
+  Eq (PriceOfChoosingTwo.volumeMean (PriceOfChoosingTwo.orbitKernel lam V) lam) (PriceOfChoosingTwo.classicalY lam) :=
+  _
+
+theorem PriceOfChoosingTwo.twoLevel_ratio_limit (delta : Real) (hdelta : LT.lt (OfNat.ofNat 0) delta) :
+  Exists
+    (fun (eta : Real) =>
+    And (LT.lt (OfNat.ofNat 0) eta)
+      (forall (eps : Real),
+      LT.lt (OfNat.ofNat 0) eps → LT.lt eps eta → LT.lt
+        (abs
+          (HSub.hSub (PriceOfChoosingTwo.normalizedWorst (PriceOfChoosingTwo.twoLevelSpectrum eps))
+            PriceOfChoosingTwo.cStar)) delta)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 41260 declarations with no errors

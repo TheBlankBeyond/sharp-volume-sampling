@@ -1,0 +1,1174 @@
+{
+  "d_minus_theta": [
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-5 + 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-13/2 + 9*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "-3 + 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "1/2 + 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "-3/2 + 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "-1 + 2*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "1 + sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "1/2 + sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "sqrt(5)/2 + 3/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "coefficient": "1",
+      "sign": 1
+    }
+  ],
+  "feasible_lower": [
+    {
+      "powers": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "14 - 6*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "29 - 12*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "21 - 9*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "13 - 6*sqrt(5)",
+      "sign": -1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "39/2 - 15*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "59/2 - 23*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "20 - 8*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "10 - 4*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "27/2 - 11*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "coefficient": "7/2 - 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "coefficient": "9/2 - 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "coefficient": "21/2 - 7*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "coefficient": "15/2 - 5*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "coefficient": "15/2 - 5*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "coefficient": "21/2 - 7*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "coefficient": "3/2 - sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "coefficient": "3/2 - sqrt(5)/2",
+      "sign": 1
+    }
+  ],
+  "endpoint_f2": [
+    {
+      "powers": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "14 - 6*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "29 - 12*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "16 - 6*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "8 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "39/2 - 15*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "19 - 7*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "19/2 - 7*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "coefficient": "9/2 - 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "coefficient": "6 - 2*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "coefficient": "3/2 - sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "coefficient": "3/2 - sqrt(5)/2",
+      "sign": 1
+    }
+  ],
+  "interior_f2": [
+    {
+      "powers": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-80 + 36*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-233 + 105*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "-160 + 72*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "-73 + 33*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "-485/2 + 219*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "-333 + 150*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-152 + 69*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "-106 + 48*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-98 + 45*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "coefficient": "-31/2 + 15*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "coefficient": "-106 + 48*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "coefficient": "-437/2 + 197*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "coefficient": "-199/2 + 91*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "coefficient": "-277/2 + 125*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "coefficient": "-129 + 59*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "coefficient": "-39/2 + 19*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "coefficient": "-26 + 12*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "coefficient": "-75/2 + 35*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "coefficient": "-23/2 + 11*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "coefficient": "-33/2 + 15*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "coefficient": "-91/2 + 41*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "coefficient": "-41/2 + 19*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "coefficient": "-87/2 + 39*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "coefficient": "-81/2 + 37*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "coefficient": "-6 + 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "coefficient": "-33/2 + 15*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "coefficient": "-24 + 11*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "coefficient": "-15/2 + 7*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "coefficient": "-2 + sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "coefficient": "-4 + 2*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "coefficient": "-2 + sqrt(5)",
+      "sign": 1
+    }
+  ],
+  "interior_fc": [
+    {
+      "powers": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-160 + 72*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-466 + 210*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "-278 + 126*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "-104 + 48*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "-485 + 219*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "-574 + 261*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-207 + 96*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "-144 + 66*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-89 + 42*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "coefficient": "8 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "coefficient": "-212 + 96*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "coefficient": "-372 + 170*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "coefficient": "-255/2 + 119*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "coefficient": "-179 + 83*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "coefficient": "-195/2 + 95*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "coefficient": "20 - 8*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "coefficient": "-19 + 9*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "coefficient": "-2 + 2*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "coefficient": "55/2 - 23*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "coefficient": "21/2 - 9*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "coefficient": "-33 + 15*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "coefficient": "-76 + 35*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "coefficient": "-49/2 + 23*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "coefficient": "-53 + 25*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "coefficient": "-49/2 + 25*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "coefficient": "17/2 - 7*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "coefficient": "-10 + 5*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "coefficient": "7/2 - sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "coefficient": "41/2 - 17*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "coefficient": "7 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "coefficient": "7/2 - 3*sqrt(5)/2",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "coefficient": "7 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "coefficient": "7/2 - 3*sqrt(5)/2",
+      "sign": 1
+    }
+  ],
+  "endpoint_fc": [
+    {
+      "powers": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "14 - 6*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "coefficient": "21 - 9*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "14 - 6*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "7 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "coefficient": "7 - 3*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "coefficient": "10 - 4*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "coefficient": "5 - 2*sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    },
+    {
+      "powers": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "3 - sqrt(5)",
+      "sign": 1
+    }
+  ]
+}
